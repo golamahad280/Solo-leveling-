@@ -1,0 +1,6 @@
+{
+  "name": "Solo Leveling – Fitness System",
+  "description": "A mobile-first workout RPG app inspired by the System from Solo Leveling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
